@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # My Modern Web Project
 
 A responsive and user-friendly single-page website built with **HTML5, CSS3, Bootstrap 5, and JavaScript**. The project is designed for modern web standards with smooth animations and a clean layout.
@@ -22,3 +23,6 @@ A responsive and user-friendly single-page website built with **HTML5, CSS3, Boo
 
 ## 📁 Folder Structure
 
+=======
+# MultiPages-Portfolio
+>>>>>>> 9b9fb97d8e9bf84c2fb96819a8f21c3e1571c53e
